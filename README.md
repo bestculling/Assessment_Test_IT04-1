@@ -34,7 +34,7 @@ Monorepo สำหรับฟอร์มลงทะเบียนผู้�
      │ HTTP (internal)             │
      ▼                             ▼
 ┌───────────────────────┐   ┌──────────────────────┐
-│ profile-service — Go  │   │  PostgreSQL 16       │
+│ profile-service — Go  │   │  PostgreSQL 17       │
 │ POST /api/profiles    │   │  schema: user_db     │
 │ GET  /api/profiles/:id│◄──┤  schema: profile_db  │
 │     (Port 5002)       │   │    (Port 5432)       │
@@ -58,7 +58,7 @@ Monorepo สำหรับฟอร์มลงทะเบียนผู้�
 | Frontend | Vue 3 (Composition API), TypeScript, Vite 6, Tailwind CSS v4, Axios |
 | user-service | C# .NET 10, ASP.NET Core, EF Core 10 (Npgsql), FluentValidation, Swagger |
 | profile-service | Go 1.26.1, `net/http` (1.22+ pattern routing), pgx v5 |
-| Database | PostgreSQL 16 |
+| Database | PostgreSQL 17 |
 | Orchestration | Docker Compose |
 
 ## โครงสร้างโปรเจค
@@ -180,7 +180,7 @@ user_db.users (
 - .NET 10 SDK
 - Go 1.26.1+
 - Node.js 20+
-- PostgreSQL 16 (รัน schema จาก `db/init/01-init.sql`)
+- PostgreSQL 17 (รัน schema จาก `db/init/01-init.sql`)
 
 ### รันแต่ละ service
 ```bash
