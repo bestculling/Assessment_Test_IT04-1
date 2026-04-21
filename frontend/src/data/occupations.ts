@@ -1,0 +1,16 @@
+export const OCCUPATIONS: readonly string[] = [
+  'Software Engineer',
+  'Data Scientist',
+  'Product Manager',
+  'UX Designer',
+  'QA Engineer',
+  'DevOps Engineer',
+  'Business Analyst',
+  'Accountant',
+  'Marketing',
+  'Teacher',
+  'Doctor',
+  'Nurse',
+  'Student',
+  'Other',
+];

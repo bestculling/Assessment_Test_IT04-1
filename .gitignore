@@ -1,0 +1,27 @@
+# env
+.env
+
+# node
+node_modules/
+dist/
+.vite/
+
+# .NET
+bin/
+obj/
+*.user
+
+# go
+*.exe
+*.test
+*.out
+vendor/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# logs
+*.log
